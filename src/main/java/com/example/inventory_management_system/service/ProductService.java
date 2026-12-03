@@ -88,5 +88,4 @@ public class ProductService {
         data.put("totalCategories", categoryRepository.countByUserId(userId));
         return data;
     }
-
 }
